@@ -394,10 +394,26 @@ function nextOpp(leg){
 }
 function allowedHTML(leg){
   const n = nextOpp(leg), a = remote.allowed && remote.allowed[leg.id];
-  if(!n || !a || !a.teams || !a.teams[n.team]) return "";
-  const t = a.teams[n.team];
-  return '<div class="allows">Next: <b>' + esc(n.label) + '</b> (week ' + n.wk + ') allows <b>' + fmt(t[0], leg.dec) + '</b> ' + leg.unit +
-    '/g to ' + esc(a.pos) + 's &middot; rank ' + t[1] + ' of ' + a.n + '</div>';
+  const c = compute(leg);
+  const live = c.kind === "pace" && leg.dir === "over" && c.req !== null && !["Cashed","Missed","Locked","Dead"].includes(c.badge);
+  const need = live ? 'needs <b>' + fmt(c.req, leg.dec) + '</b> ' + leg.unit + '/g' : '';
+  const t = n && a && a.teams && a.teams[n.team];
+  const allows = t ? '<b>' + esc(n.label) + '</b> (week ' + n.wk + ') allows <b>' + fmt(t[0], leg.dec) + '</b> ' + leg.unit +
+    '/g to ' + esc(a.pos) + 's &middot; rank ' + t[1] + ' of ' + a.n : '';
+  const sp = gamesToSpare(leg);
+  const spare = sp === null ? '' : (sp > 0 ? 'can miss <b>' + sp + '</b> of ' + c.remaining + ' games and still clear' : 'needs every remaining game at his pace');
+  const line = [need, allows ? 'Next: ' + allows : '', spare].filter(Boolean).join(' &middot; ');
+  return line ? '<div class="allows">' + line + '</div>' : "";
+}
+/* Games to spare: of the games left, how many the leg can skip and still clear its line at his 2026 per-game rate
+   (games left minus the games he needs). Over legs that are still open with a rate to go on; null when it doesn't apply
+   (under legs, settled legs, no games logged, or a leg already behind its own rate). */
+function gamesToSpare(leg){
+  const c = compute(leg);
+  if(c.kind !== "pace" || leg.dir !== "over" || c.played < 2 || !(c.seasonRate > 0)) return null;
+  if(["Cashed","Missed","Locked","Dead"].includes(c.badge) || onLostSlip(leg)) return null;
+  const spare = c.remaining - Math.ceil((c.target - c.cur) / c.seasonRate - 1e-9);
+  return spare >= 0 ? spare : null;
 }
 
 /* ---------- views ---------- */
