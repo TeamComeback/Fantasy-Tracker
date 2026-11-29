@@ -15,6 +15,8 @@ permissions:
 
 jobs:
   autofill:
+    # HQ halt (The Standard, Art. I): skip every run while the HQ_HALT variable is "true".
+    if: ${{ vars.HQ_HALT != 'true' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
