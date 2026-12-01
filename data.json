@@ -22,8 +22,8 @@
  ],
  "legs": {
   "bowers": {
-   "inj": "Q",
-   "injNote": "Bowers (ankle/quadriceps) remains listed as questionable but is viewed as \"unlikely\" to play Sunday against the Browns, Ian Rapoport of NFL Network reports.",
+   "inj": "O",
+   "injNote": "Following Sunday's 16-13 win over the Browns, coach Klint Kubiak indicated that Bowers -- who was inactive for a second straight game -- is expected to return to action after the Raiders' Week 13 bye, Adam Hill of the Las Vegas Review-Journ",
    "weeks": {
     "1": {
      "val": 0,
@@ -151,7 +151,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "inactive"
+   "injNote": "Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of boltbeat.com reports."
   },
   "moore": {
    "inj": "",
@@ -1054,7 +1054,7 @@
    "settled": "win"
   }
  },
- "injuriesUpdated": "2026-11-29 16:26 ET",
+ "injuriesUpdated": "2026-12-01 06:10 ET",
  "allowed": {
   "bowers": {
    "pos": "TE",
