@@ -23,7 +23,7 @@
  "legs": {
   "bowers": {
    "inj": "O",
-   "injNote": "Following Sunday's 16-13 win over the Browns, coach Klint Kubiak indicated that Bowers -- who was inactive for a second straight game -- is expected to return to action after the Raiders' Week 13 bye, Adam Hill of the Las Vegas Review-Journ",
+   "injNote": "out",
    "weeks": {
     "1": {
      "val": 0,
@@ -95,7 +95,7 @@
    }
   },
   "herbert": {
-   "inj": "O",
+   "inj": "Q",
    "weeks": {
     "1": {
      "val": 1,
@@ -163,7 +163,7 @@
      "inj": "O"
     }
    },
-   "injNote": "Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of boltbeat.com reports."
+   "injNote": "Herbert (concussion) was listed as a limited participant in Wednesday's practice."
   },
   "moore": {
    "inj": "",
@@ -307,7 +307,7 @@
    }
   },
   "evans": {
-   "inj": "",
+   "inj": "Q",
    "weeks": {
     "1": {
      "val": 1,
@@ -377,7 +377,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": ""
+   "injNote": "San Francisco head coach Kyle Shanahan said that Evans (Achilles) won't practice Wednesday in what amounts to a maintenance day, Cam Inman of The San Jose Mercury News reports."
   },
   "lamar": {
    "inj": "IR",
@@ -1101,7 +1101,7 @@
    "settled": "win"
   }
  },
- "injuriesUpdated": "2026-12-01 06:10 ET",
+ "injuriesUpdated": "2026-12-03 16:10 ET",
  "allowed": {
   "bowers": {
    "pos": "TE",
