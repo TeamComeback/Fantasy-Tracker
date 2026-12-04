@@ -163,7 +163,7 @@
      "inj": "O"
     }
    },
-   "injNote": "Herbert (concussion) was listed as a limited participant in Wednesday's practice."
+   "injNote": "Herbert (concussion) was listed as a full participant in Thursday's practice."
   },
   "moore": {
    "inj": "",
@@ -377,7 +377,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "San Francisco head coach Kyle Shanahan said that Evans (Achilles) won't practice Wednesday in what amounts to a maintenance day, Cam Inman of The San Jose Mercury News reports."
+   "injNote": "Evans (Achilles) was listed as a non-participant in Thursday's practice, Eric Branch of the San Francisco Chronicle reports."
   },
   "lamar": {
    "inj": "IR",
@@ -1101,7 +1101,7 @@
    "settled": "win"
   }
  },
- "injuriesUpdated": "2026-12-03 16:10 ET",
+ "injuriesUpdated": "2026-12-04 05:48 ET",
  "allowed": {
   "bowers": {
    "pos": "TE",
