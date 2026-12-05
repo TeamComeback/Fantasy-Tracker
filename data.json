@@ -163,7 +163,7 @@
      "inj": "O"
     }
    },
-   "injNote": "Herbert (concussion) was listed as a full participant in Thursday's practice."
+   "injNote": "Herbert (concussion) was a full participant in Friday's practice and is listed as questionable for Sunday's game against the Buccaneers, Noah Furtado of The Athletic reports."
   },
   "moore": {
    "inj": "",
@@ -377,7 +377,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "Evans (Achilles) was listed as a non-participant in Thursday's practice, Eric Branch of the San Francisco Chronicle reports."
+   "injNote": "Evans (Achilles) is listed as questionable for Sunday's game against the Giants, Matt Maiocco of NBC Sports Bay Area reports."
   },
   "lamar": {
    "inj": "IR",
@@ -1107,7 +1107,7 @@
    "settled": "win"
   }
  },
- "injuriesUpdated": "2026-12-04 05:48 ET",
+ "injuriesUpdated": "2026-12-04 22:04 ET",
  "allowed": {
   "bowers": {
    "pos": "TE",
