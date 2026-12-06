@@ -95,7 +95,7 @@
    }
   },
   "herbert": {
-   "inj": "Q",
+   "inj": "",
    "weeks": {
     "1": {
      "val": 1,
@@ -163,7 +163,7 @@
      "inj": "O"
     }
    },
-   "injNote": "Herbert (concussion) was a full participant in Friday's practice and is listed as questionable for Sunday's game against the Buccaneers, Noah Furtado of The Athletic reports."
+   "injNote": ""
   },
   "moore": {
    "inj": "",
@@ -307,7 +307,7 @@
    }
   },
   "evans": {
-   "inj": "Q",
+   "inj": "",
    "weeks": {
     "1": {
      "val": 1,
@@ -377,7 +377,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "Evans (Achilles) is listed as questionable for Sunday's game against the Giants, Matt Maiocco of NBC Sports Bay Area reports."
+   "injNote": ""
   },
   "lamar": {
    "inj": "IR",
@@ -1107,7 +1107,7 @@
    "settled": "win"
   }
  },
- "injuriesUpdated": "2026-12-04 22:04 ET",
+ "injuriesUpdated": "2026-12-06 16:27 ET",
  "allowed": {
   "bowers": {
    "pos": "TE",
