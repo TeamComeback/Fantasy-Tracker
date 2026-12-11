@@ -23,7 +23,7 @@
  "legs": {
   "bowers": {
    "inj": "Q",
-   "injNote": "Raiders coach Klint Kubiak said that Bowers (ankle) was limited at practice Wednesday, but added that he \"expects (the TE) to go\" Sunday against the Chargers, Levi Edwards of the Raiders' official site reports.",
+   "injNote": "Bowers (ankle) remained a limited participant in Thursday's practice, Anthony Galaviz of The Fresno Bee reports.",
    "weeks": {
     "1": {
      "val": 0,
@@ -392,7 +392,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "Head coach Kyle Shanahan said Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports."
+   "injNote": "Though Evans (Achilles) wasn't practicing Thursday, he was spotted working out off to the side, Nick Wagoner of ESPN.com reports."
   },
   "lamar": {
    "inj": "IR",
@@ -1152,7 +1152,7 @@
    "settled": "win"
   }
  },
- "injuriesUpdated": "2026-12-10 04:57 ET",
+ "injuriesUpdated": "2026-12-11 06:09 ET",
  "allowed": {
   "bowers": {
    "pos": "TE",
