@@ -22,8 +22,8 @@
  ],
  "legs": {
   "bowers": {
-   "inj": "Q",
-   "injNote": "Bowers (ankle) will be listed as questionable for Sunday's game against the Chargers, but Raiders coach Klint Kubiak expects the tight end to play, Sam Warren of The Athletic reports.",
+   "inj": "",
+   "injNote": "",
    "weeks": {
     "1": {
      "val": 0,
@@ -317,7 +317,7 @@
    }
   },
   "evans": {
-   "inj": "Q",
+   "inj": "",
    "weeks": {
     "1": {
      "val": 1,
@@ -392,7 +392,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "Evans (Achilles) is back at practice Friday, Matt Maiocco of NBC Sports Bay Area reports."
+   "injNote": ""
   },
   "lamar": {
    "inj": "IR",
@@ -1152,7 +1152,7 @@
    "settled": "win"
   }
  },
- "injuriesUpdated": "2026-12-12 06:29 ET",
+ "injuriesUpdated": "2026-12-13 23:33 ET",
  "allowed": {
   "bowers": {
    "pos": "TE",
