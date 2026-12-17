@@ -22,8 +22,8 @@
  ],
  "legs": {
   "bowers": {
-   "inj": "",
-   "injNote": "",
+   "inj": "Q",
+   "injNote": "Bowers (ankle) was a limited participant in Wednesday's practice, Ryan McFadden of ESPN.com reports.",
    "weeks": {
     "1": {
      "val": 0,
@@ -261,8 +261,8 @@
    "injNote": ""
   },
   "flowers": {
-   "inj": "",
-   "injNote": "",
+   "inj": "Q",
+   "injNote": "Flowers (foot) was a limited participant in Wednesday's practice.",
    "weeks": {
     "1": {
      "val": 1,
@@ -417,7 +417,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "Evans (Achilles) was deemed a non-participant on Monday's practice estimate, Matt Maiocco of NBC Sports Bay Area reports."
+   "injNote": "Evans (Achilles) is listed as questionable for Thursday's game against the Chargers, Matt Maiocco of NBC Sports Bay Area reports."
   },
   "lamar": {
    "inj": "IR",
@@ -863,7 +863,7 @@
      "inj": "O"
     }
    },
-   "injNote": "The NFL has lifted the suspension of Nacua, who remains on IR due to knee and toe injuries, Aaron Wilson of KPRC 2 Houston r reports."
+   "injNote": "Nacua (knee/toe) had his three-game suspension lifted Monday and remains on injured reserve, Aaron Wilson of KPRC 2 Houston reports."
   },
   "fox": {
    "inj": "",
@@ -1024,8 +1024,8 @@
    "injNote": ""
   },
   "zayrush": {
-   "inj": "",
-   "injNote": "",
+   "inj": "Q",
+   "injNote": "Flowers (foot) was a limited participant in Wednesday's practice.",
    "weeks": {
     "1": {
      "val": 0,
@@ -1213,7 +1213,7 @@
    "settled": "win"
   }
  },
- "injuriesUpdated": "2026-12-15 11:12 ET",
+ "injuriesUpdated": "2026-12-16 20:55 ET",
  "allowed": {
   "bowers": {
    "pos": "TE",
