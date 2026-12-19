@@ -22,8 +22,8 @@
  ],
  "legs": {
   "bowers": {
-   "inj": "Q",
-   "injNote": "Bowers (ankle) remained limited at practice Thursday, Ryan McFadden of ESPN.com reports.",
+   "inj": "",
+   "injNote": "",
    "weeks": {
     "1": {
      "val": 0,
@@ -266,8 +266,8 @@
    "injNote": ""
   },
   "flowers": {
-   "inj": "Q",
-   "injNote": "The Ravens listed Flowers (foot) as a limited participant in Thursday's practice.",
+   "inj": "",
+   "injNote": "",
    "weeks": {
     "1": {
      "val": 1,
@@ -342,7 +342,7 @@
    }
   },
   "evans": {
-   "inj": "",
+   "inj": "Q",
    "weeks": {
     "1": {
      "val": 1,
@@ -427,7 +427,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": ""
+   "injNote": "Head coach Kyle Shanahan said Friday that the left Achilles injury suffered by Evans during Thursday's win at the Chargers \"doesn't seem as bad\" as his previous right Achilles issue, Matt Barrows of The Athletic reports."
   },
   "lamar": {
    "inj": "IR",
@@ -1039,8 +1039,8 @@
    "injNote": ""
   },
   "zayrush": {
-   "inj": "Q",
-   "injNote": "The Ravens listed Flowers (foot) as a limited participant in Thursday's practice.",
+   "inj": "",
+   "injNote": "",
    "weeks": {
     "1": {
      "val": 0,
@@ -1228,7 +1228,7 @@
    "settled": "win"
   }
  },
- "injuriesUpdated": "2026-12-17 19:59 ET",
+ "injuriesUpdated": "2026-12-18 19:53 ET",
  "allowed": {
   "bowers": {
    "pos": "TE",
