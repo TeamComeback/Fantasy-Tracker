@@ -22,8 +22,8 @@
  ],
  "legs": {
   "bowers": {
-   "inj": "",
-   "injNote": "",
+   "inj": "Q",
+   "injNote": "Bowers (ankle) was a limited participant in Wednesday's practice, Sam Warren of The Athletic reports.",
    "weeks": {
     "1": {
      "val": 0,
@@ -442,7 +442,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "Head coach Kyle Shanahan said Friday that the left Achilles injury suffered by Evans during Thursday's win at the Chargers \"doesn't seem as bad\" as his previous right Achilles issue, Matt Barrows of The Athletic reports."
+   "injNote": "Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports."
   },
   "lamar": {
    "inj": "IR",
@@ -582,7 +582,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "Head coach Kevin Stefanski said Monday that \"there is nothing structurally wrong, nothing torn\" after Robinson left Sunday's win against the Commanders due to a knee injury, and the running back is considered \"day-to-day,\" Tori McElhaney of"
+   "injNote": "Robinson (knee) didn't practice Wednesday, Tori McElhaney of the Falcons' official site reports."
   },
   "johnston": {
    "inj": "",
@@ -1280,7 +1280,7 @@
    "settled": "win"
   }
  },
- "injuriesUpdated": "2026-12-21 22:29 ET",
+ "injuriesUpdated": "2026-12-23 20:54 ET",
  "allowed": {
   "bowers": {
    "pos": "TE",
