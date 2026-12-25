@@ -22,8 +22,8 @@
  ],
  "legs": {
   "bowers": {
-   "inj": "Q",
-   "injNote": "Bowers (ankle) was a limited participant in Wednesday's practice, Sam Warren of The Athletic reports.",
+   "inj": "",
+   "injNote": "",
    "weeks": {
     "1": {
      "val": 0,
@@ -442,7 +442,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports."
+   "injNote": "Evans (Achilles) didn't practice Thursday, Matt Maiocco of NBC Sports Bay Area reports."
   },
   "lamar": {
    "inj": "IR",
@@ -582,7 +582,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "Robinson (knee) didn't practice Wednesday, Tori McElhaney of the Falcons' official site reports."
+   "injNote": "Robinson (knee) was a non-participant in Thursday's practice, per Daniel Flick of The Atlanta Journal-Constitution, but he is \"improving\" and could still play Sunday against Tampa Bay, Josh Kendall of The Athletic reports."
   },
   "johnston": {
    "inj": "",
@@ -1280,7 +1280,7 @@
    "settled": "win"
   }
  },
- "injuriesUpdated": "2026-12-23 20:54 ET",
+ "injuriesUpdated": "2026-12-24 20:49 ET",
  "allowed": {
   "bowers": {
    "pos": "TE",
