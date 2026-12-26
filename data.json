@@ -357,7 +357,7 @@
    }
   },
   "evans": {
-   "inj": "Q",
+   "inj": "O",
    "weeks": {
     "1": {
      "val": 1,
@@ -442,7 +442,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "Evans (Achilles) didn't practice Thursday, Matt Maiocco of NBC Sports Bay Area reports."
+   "injNote": "Evans (Achilles) has been ruled out for Sunday's game at Kansas City, Matt Maiocco of NBC Sports Bay Area reports."
   },
   "lamar": {
    "inj": "IR",
@@ -504,7 +504,7 @@
    "settled": "loss"
   },
   "bijan": {
-   "inj": "Q",
+   "inj": "O",
    "weeks": {
     "1": {
      "val": 8,
@@ -582,7 +582,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "Robinson (knee) was a non-participant in Thursday's practice, per Daniel Flick of The Atlanta Journal-Constitution, but he is \"improving\" and could still play Sunday against Tampa Bay, Josh Kendall of The Athletic reports."
+   "injNote": "Robinson (knee) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports."
   },
   "johnston": {
    "inj": "",
@@ -1280,7 +1280,7 @@
    "settled": "win"
   }
  },
- "injuriesUpdated": "2026-12-24 20:49 ET",
+ "injuriesUpdated": "2026-12-25 20:45 ET",
  "allowed": {
   "bowers": {
    "pos": "TE",
