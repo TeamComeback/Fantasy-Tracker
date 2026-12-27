@@ -191,7 +191,7 @@
    "injNote": ""
   },
   "moore": {
-   "inj": "",
+   "inj": "Q",
    "weeks": {
     "1": {
      "val": 100,
@@ -273,7 +273,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": ""
+   "injNote": "Moore said after Friday's 24-20 win at Denver that the Bills will \"get more detail\" on the left knee injury that he suffered during that contest, Terrin Waack of The Buffalo News reports. \"First call was hyperextension,\" Moore added. \"Prett"
   },
   "flowers": {
    "inj": "",
@@ -582,7 +582,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "Robinson (knee) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports."
+   "injNote": "inactive"
   },
   "johnston": {
    "inj": "",
@@ -1280,7 +1280,7 @@
    "settled": "win"
   }
  },
- "injuriesUpdated": "2026-12-25 20:45 ET",
+ "injuriesUpdated": "2026-12-27 13:34 ET",
  "allowed": {
   "bowers": {
    "pos": "TE",
