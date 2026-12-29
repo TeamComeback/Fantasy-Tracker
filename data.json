@@ -273,7 +273,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "Moore said after Friday's 24-20 win at Denver that the Bills will \"get more detail\" on the left knee injury that he suffered during that contest, Terrin Waack of The Buffalo News reports. \"First call was hyperextension,\" Moore added. \"Prett"
+   "injNote": "Moore (knee) received positive news after further evaluation of his knee injury, Jay Skurski of The Buffalo News reports."
   },
   "flowers": {
    "inj": "",
@@ -442,7 +442,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "Evans (Achilles) has been ruled out for Sunday's game at Kansas City, Matt Maiocco of NBC Sports Bay Area reports."
+   "injNote": "Head coach Kyle Shanahan said Monday that he won't rule out Evans (Achilles) or Deebo Samuel (shoulder) for the 49ers' Week 17 game against the Eagles, Nick Wagoner of ESPN.com reports."
   },
   "lamar": {
    "inj": "IR",
@@ -582,7 +582,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "inactive"
+   "injNote": "Robinson (knee) remains day-to-day, with head coach Kevin Stefanski saying Monday that a \"better update\" is expected Wednesday, Marc Raimondi of ESPN.com reports."
   },
   "johnston": {
    "inj": "",
@@ -833,7 +833,7 @@
    "injNote": ""
   },
   "nacua": {
-   "inj": "IR",
+   "inj": "",
    "weeks": {
     "1": {
      "val": 0,
@@ -915,7 +915,7 @@
      "inj": "O"
     }
    },
-   "injNote": "Nacua (knee/toe) had his three-game suspension lifted Monday and remains on injured reserve, Aaron Wilson of KPRC 2 Houston reports."
+   "injNote": ""
   },
   "fox": {
    "inj": "",
@@ -1280,7 +1280,7 @@
    "settled": "win"
   }
  },
- "injuriesUpdated": "2026-12-27 13:34 ET",
+ "injuriesUpdated": "2026-12-28 23:23 ET",
  "allowed": {
   "bowers": {
    "pos": "TE",
