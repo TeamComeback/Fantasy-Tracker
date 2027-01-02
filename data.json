@@ -201,7 +201,7 @@
    "injNote": ""
   },
   "moore": {
-   "inj": "Q",
+   "inj": "O",
    "weeks": {
     "1": {
      "val": 100,
@@ -288,7 +288,7 @@
      "note": "Auto-filled from nflverse weekly stats."
     }
    },
-   "injNote": "Moore (knee) remained listed as a non-participant in practice Thursday."
+   "injNote": "Head coach Joe Brady said that Moore (knee) will be ruled out for Sunday's game against the Dolphins, Katherine Fitzgerald of The Buffalo News reports."
   },
   "flowers": {
    "inj": "",
@@ -382,7 +382,7 @@
    }
   },
   "evans": {
-   "inj": "Q",
+   "inj": "O",
    "weeks": {
     "1": {
      "val": 1,
@@ -473,7 +473,7 @@
      "inj": "O"
     }
    },
-   "injNote": "Evans (Achilles) didn't practice Thursday, Matt Maiocco of NBC Sports Bay Area reports."
+   "injNote": "Evans (Achilles) has been ruled out for Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports."
   },
   "lamar": {
    "inj": "IR",
@@ -1363,7 +1363,7 @@
    "settled": "win"
   }
  },
- "injuriesUpdated": "2026-12-31 21:07 ET",
+ "injuriesUpdated": "2027-01-01 21:12 ET",
  "allowed": {
   "bowers": {
    "pos": "TE",
